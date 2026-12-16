@@ -34,7 +34,7 @@ A responsive peer-to-peer skill exchange web application built with HTML5, CSS3,
 After registering, open phpMyAdmin, select the `skillbridge` database, open the SQL tab, and run this query with your registered email:
 
 ```sql
-UPDATE users SET role='admin' WHERE email='your-email@example.com';
+UPDATE users SET role='admin' WHERE email='thakuratulchauhan0021@gmail.com';
 ```
 
 Log out and log in again. The Admin link will appear in the navigation.
